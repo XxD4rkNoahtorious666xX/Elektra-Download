@@ -1,0 +1,33 @@
+{
+  "format": "elektra-3d-model",
+  "version": 1,
+  "profile": {
+    "id": "5d4c7ab15dbf486480a00b3d21467fe4",
+    "name": "Beam",
+    "shape": "beam",
+    "width": 83,
+    "length": 95,
+    "universe": 0,
+    "start": 1,
+    "channels": {
+      "pan": 1,
+      "pan_fine": 2,
+      "tilt": 3,
+      "tilt_fine": 4,
+      "dimmer": 0,
+      "red": 0,
+      "green": 0,
+      "blue": 0
+    },
+    "pan": {
+      "travel": 540,
+      "offset": 0,
+      "invert": false
+    },
+    "tilt": {
+      "travel": 270,
+      "offset": 0,
+      "invert": false
+    }
+  }
+}

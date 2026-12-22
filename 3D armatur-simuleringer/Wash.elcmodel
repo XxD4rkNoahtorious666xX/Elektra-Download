@@ -1,0 +1,33 @@
+{
+  "format": "elektra-3d-model",
+  "version": 1,
+  "profile": {
+    "id": "c290b79734024ce581c133aa9d7a168f",
+    "name": "Wash",
+    "shape": "wash",
+    "width": 100,
+    "length": 66,
+    "universe": 0,
+    "start": 1,
+    "channels": {
+      "pan": 1,
+      "pan_fine": 2,
+      "tilt": 3,
+      "tilt_fine": 4,
+      "dimmer": 0,
+      "red": 0,
+      "green": 0,
+      "blue": 0
+    },
+    "pan": {
+      "travel": 540,
+      "offset": 0,
+      "invert": false
+    },
+    "tilt": {
+      "travel": 270,
+      "offset": 0,
+      "invert": false
+    }
+  }
+}
