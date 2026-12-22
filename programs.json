@@ -6,17 +6,16 @@
       "name": "Elektra Light Controller",
       "short": "ELC+",
       "description": "Styr DMX, Art-Net og lysarmaturer.",
-      "version": "0.1.0",
-      "app_id": "Elektra.LightController.Qt",
-      "executable": "Elektra Light Controller Qt.exe",
-      "tag": "elc-v1.0.0",
-      "asset": "Elektra_Light_Controller_Qt_Setup.exe",
-      "sha256": "0fe5c0971d79b34f6c350896a8095fbc9bcd55646ad994ec443d034fc2647f69",
-      "size": 35891134,
-      "enabled": true,
+      "version": "1.2.0",
+      "app_id": "Elektra.LightController",
+      "executable": "Elektra Light Controller.exe",
+      "tag": "elc-v1.2.0",
+      "asset": "ELC_Setup.exe",
+      "sha256": "",
+      "size": 0,
+      "enabled": false,
       "data_dirs": [
-        "Elektra/Light Controller",
-        "Elektra/Light Controller Qt"
+        "Elektra/Light Controller"
       ],
       "legacy_paths": [
         "config.py"
@@ -27,11 +26,11 @@
       "name": "Elektra Kontoret System",
       "short": "EKS",
       "description": "Kontorets server og klient i én installasjon.",
-      "version": "1.0.0",
+      "version": "2.1.0",
       "app_id": "Elektra.KontoretSystem",
-      "executable": "Server/Kontoret Server.exe",
-      "tag": "eks-v1.0.0",
-      "asset": "Elektra_Kontoret_System_Setup.exe",
+      "executable": "Kontoret Server.exe",
+      "tag": "eks-v2.1.0",
+      "asset": "EKS_Setup.exe",
       "sha256": "",
       "size": 0,
       "enabled": false,
@@ -41,11 +40,10 @@
       "legacy_paths": [
         "config.py",
         "sanger_kontoret",
-        "database.db",
-        "Server/config.py"
+        "database.db"
       ],
       "extra_launchers": {
-        "client": "Client/Kontoret Client.exe"
+        "client": "Kontoret Client.exe"
       }
     },
     {
@@ -53,14 +51,14 @@
       "name": "Elektra Movinghead Simulator",
       "short": "EMS",
       "description": "3D-simulering av lysarmaturer og Art-Net.",
-      "version": "0.3.5",
+      "version": "1.0.0",
       "app_id": "Elektra.MovingheadSimulator",
-      "executable": "Elektra Movinghead Simulator.exe",
-      "tag": "ems-v0.3.5",
+      "executable": "Simulator.exe",
+      "tag": "EMS-v1.0.0",
       "asset": "Elektra_Movinghead_Simulator_Setup.exe",
-      "sha256": "",
-      "size": 0,
-      "enabled": false,
+      "sha256": "b399da14c8f1e24b7a1cdce34fa8cfb0fbd1ad5017055f5b6ffafe1be060b1d7",
+      "size": 28803364,
+      "enabled": true,
       "data_dirs": [
         "Elektra/Movinghead Simulator"
       ],
